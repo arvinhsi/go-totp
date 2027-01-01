@@ -17,6 +17,8 @@ go get github.com/arvinhsi/go-totp
 
 Requires Go 1.26 or later.
 
+The API may change before v1.0.0. Read the [release notes](https://github.com/arvinhsi/go-totp/releases) before you upgrade.
+
 ## Use
 
 Set up a user:
