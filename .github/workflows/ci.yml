@@ -1,3 +1,4 @@
+# CI: cancel stale runs, job timeouts, pinned govulncheck
 name: CI
 
 on:
