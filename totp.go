@@ -29,7 +29,8 @@ const (
 	// MinSecretSize is the smallest secret, in bytes, that this package accepts.
 	MinSecretSize = 16
 
-	skew    = 1
+	skew = 1
+	// modulus must equal 10^Digits.
 	modulus = 1_000_000
 )
 
